@@ -1,0 +1,2 @@
+# Blindspot
+My mini project
